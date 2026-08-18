@@ -1,0 +1,35 @@
+# [Project Name]
+
+> [One sentence: what are we building and for whom?]
+
+## Stack
+- **Language:** [e.g., TypeScript, Python, Go]
+- **Framework:** [e.g., Next.js, FastAPI, none]
+- **Database:** [e.g., PostgreSQL, SQLite, none]
+- **Deployment:** [e.g., Vercel, AWS, local only]
+
+## Project-Specific Conventions
+<!-- Add anything that overrides or extends the accelerator's base conventions. Delete this section if you're using defaults. -->
+
+## Key Decisions
+<!-- Log major project-specific decisions here, or link to entries in memory/decisions.md -->
+
+## Current Status
+<!-- Update this as the project progresses -->
+- **Phase:** [Planning / Building / Testing / Done]
+- **Current increment:** [What's being worked on now]
+- **Blocked on:** [Nothing / description of blocker]
+
+## Task Tracking
+- `tasks/todo.md` — Current implementation plan and session checklist
+- `tasks/scratch-lessons.md` — In-session learnings scratchpad (feeds into retrospective, not durable memory)
+
+## Scope
+<!-- Filled in by the Planner agent after the first session -->
+
+### In scope (v1)
+- [ ] [Increment 1]
+- [ ] [Increment 2]
+
+### Deferred
+- [Feature or concern explicitly cut, with rationale]

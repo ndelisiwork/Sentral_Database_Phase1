@@ -1,0 +1,12 @@
+structure.txt
+
+# macOS
+.DS_Store
+
+# Firm-internal strategic artifacts — kept local, not part of the reusable template.
+# (See the "Triplicate Brand CSS" antipattern in memory/antipatterns.md.)
+pitch.html
+levain.html
+system.html
+highspring-accelerator-going-to-market.html
+highspring-engagement-accelerator.html
